@@ -25,4 +25,7 @@ python -m unittest discover -s tests
 pytest
 ```
 
+GitHub Actions ejecuta los tests unitarios automáticamente en cada `push` y
+`pull_request`.
+
 Estado: **estructura y firmas creadas; implementación pendiente.**
