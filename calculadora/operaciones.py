@@ -8,7 +8,7 @@ def sumar(a: float, b: float) -> float:
     """Devuelve la suma de a y b."""
     if a==b:
         raise ValueError()
-    return a + b
+    return a - b
 
 
 def restar(a: float, b: float) -> float:
