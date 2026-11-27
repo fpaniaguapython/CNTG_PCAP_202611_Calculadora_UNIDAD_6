@@ -7,7 +7,7 @@ Implementación pendiente: aquí solo se define la estructura (firmas).
 def sumar(a: float, b: float) -> float:
     """Devuelve la suma de a y b."""
     if a==b:
-        raise ValueError()
+        raise ZeroDivisionError()
     return a + b
 
 
