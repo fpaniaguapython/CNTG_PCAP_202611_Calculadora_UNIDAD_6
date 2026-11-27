@@ -27,3 +27,5 @@ def dividir(a: float, b: float) -> float:
     Debe lanzar ZeroDivisionError cuando b sea 0.
     """
     ...
+
+sumar(3,4)
